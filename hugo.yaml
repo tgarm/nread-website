@@ -1,4 +1,44 @@
-baseURL: https://example.org/
+baseURL: https://nread-app.brimod.com/
 languageCode: en-us
-title: My New Hugo Site
+title: NRead App
 theme: ["PaperMod"]
+
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+params:
+  env: production
+  description: "NRead is built to help memorize Classic Articles"
+  keywords: [NRead, Classic Article, YouRead]
+  author: Brightao Tech
+  images: ["<link or path of image for opengraph, twitter-cards>"]
+  DateFormat: "2006-01-20"
+  defaultTheme: auto # dark, light
+  disableThemeToggle: false
+
+  ShowReadingTime: true
+  ShowShareButtons: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: false
+  ShowWordCount: true
+  ShowRssButtonInSectionTermList: true
+  UseHugoToc: true
+  disableSpecial1stPost: false
+  disableScrollToTop: false
+  comments: false
+  hidemeta: false
+  hideSummary: false
+  showtoc: false
+  tocopen: false
